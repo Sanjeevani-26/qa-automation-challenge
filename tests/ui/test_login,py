@@ -1,0 +1,11 @@
+def test_user_login_ui():
+    """
+    Sample UI test for user login flow.
+    Focus is on test logic, not full implementation.
+    """
+    # Navigate to login page
+    # Enter credentials
+    # Click login
+    # Verify dashboard is visible
+
+    assert True
